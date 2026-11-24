@@ -12,6 +12,8 @@ I build tools that help people use AI without outsourcing their judgment. After 
 
 ## The tools
 
+### Judgment Collection
+
 The **Judgment Collection** offers four independent skills you can use together or on their own:
 
 - **[The Briefing Room](https://glichtenthal.github.io/agent-skills/briefing-room/)** turns scattered context into a brief you can think with.

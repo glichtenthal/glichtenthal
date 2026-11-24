@@ -29,6 +29,6 @@ For design and implementation, the complementary **[Product Design Director and 
 
 ## Judgment in practice
 
-**[Media, Tech & AI Executive Recruiter](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt)** applies this approach to career decisions for business-side roles. The current plugin is private; the repository documents its [product history and availability](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt#product-history-and-availability).
+**[Media, Tech & AI Executive Recruiter](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt)** applies this approach to career decisions for business-side roles. It began as a public custom GPT, and the current plugin is private. Use the [copy-and-paste recruiter guide](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt/blob/main/RECRUITER-GUIDE.md) for role fit, interview practice, and offer comparisons in your own ChatGPT chat.
 
 Explore the [full catalog, use cases, and installation guides](https://glichtenthal.github.io/agent-skills/).

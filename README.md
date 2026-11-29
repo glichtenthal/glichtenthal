@@ -3,32 +3,31 @@
   <img alt="Greg Lichtenthal. Judgment Infrastructure for Human-Led AI." src="assets/banner-light.svg" width="100%">
 </picture>
 
-I build tools that help people use AI without outsourcing their judgment. After 20+ years in enterprise revenue and GTM at Google, Meta, and Twitter, I'm now building these tools in the open.
+**AI can help people explore more possibilities.**
 
-## Start here
+I build Judgment Infrastructure to help people bring their own context, critique, and evidence to AI-assisted work. The seven skills are independent. Choose one for the decision or task in front of you.
 
-- **Thinking through a question or decision?** Start with the [Judgment Collection](https://glichtenthal.github.io/agent-skills/start-here/).
-- **Building something with AI?** Start with [AI Project Steward](https://github.com/glichtenthal/ai-project-steward).
+<a href="https://glichtenthal.github.io/agent-skills/"><img src="assets/catalog-social-preview.png" width="600" alt="Your judgment guides the work. Explore seven independent skills for human-led AI."></a>
 
-## The tools
+**[Explore the skill catalog and installation guides](https://glichtenthal.github.io/agent-skills/)**
 
-### Judgment Collection
+## Think and decide
 
-The **Judgment Collection** offers four independent skills you can use together or on their own:
+- **The Briefing Room** turns conflicting notes, interviews, or reports into a brief that separates facts from assumptions. [Explore The Briefing Room](https://glichtenthal.github.io/agent-skills/briefing-room/)
+- **Ground Truth** pressure-tests a claim or plan and surfaces its weakest assumption. [Explore Ground Truth](https://glichtenthal.github.io/agent-skills/ground-truth/)
+- **The Quorum** brings five perspectives to a decision and keeps the disagreements visible. [Explore The Quorum](https://glichtenthal.github.io/agent-skills/the-quorum/)
+- **Test Drive** helps you design a trial around the evidence that would change your mind. [Explore Test Drive](https://glichtenthal.github.io/agent-skills/test-drive/)
 
-- **[The Briefing Room](https://glichtenthal.github.io/agent-skills/briefing-room/)** turns scattered context into a brief you can think with.
-- **[Ground Truth](https://glichtenthal.github.io/agent-skills/ground-truth/)** pressure-tests an idea before you trust it.
-- **[The Quorum](https://glichtenthal.github.io/agent-skills/the-quorum/)** examines consequential decisions through multiple lenses.
-- **[Test Drive](https://glichtenthal.github.io/agent-skills/test-drive/)** finds the smallest credible test before you commit.
+[Find the skill that fits your task](https://glichtenthal.github.io/agent-skills/start-here/#first-use)
 
-### Building with AI
+## Build with AI
 
-**[AI Project Steward](https://github.com/glichtenthal/ai-project-steward)** helps you navigate technical choices, keep decisions clear across sessions, and verify what you build. Its [examples](https://github.com/glichtenthal/ai-project-steward/tree/main/examples) and [behavioral evaluations](https://github.com/glichtenthal/ai-project-steward/tree/main/evals) show it in practice.
-
-For design and implementation, the complementary **[Product Design Director and Production Frontend Engineer](https://glichtenthal.github.io/agent-skills/product-development/)** skills work alongside Steward or independently. They are installed separately.
+- **AI Project Steward** helps you weigh trade-offs and carry your choices through the build. [Explore Steward](https://glichtenthal.github.io/agent-skills/ai-project-steward/)
+- **Product Design Director** helps you shape how the product flows, looks, and feels to use. [Explore Product Design Director](https://glichtenthal.github.io/agent-skills/product-development/#director)
+- **Production Frontend Engineer** implements the interface and checks its layout and interactions against the design. [Explore Production Frontend Engineer](https://glichtenthal.github.io/agent-skills/product-development/#engineer)
 
 ## Judgment in practice
 
 **[Media, Tech & AI Executive Recruiter](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt)** applies this approach to career decisions for business-side roles. It began as a public custom GPT, and the current plugin is private. Use the [copy-and-paste recruiter guide](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt/blob/main/RECRUITER-GUIDE.md) for role fit, interview practice, and offer comparisons in your own ChatGPT chat.
 
-Explore the [full catalog, use cases, and installation guides](https://glichtenthal.github.io/agent-skills/).
+My perspective comes from 20+ years in enterprise revenue and GTM, including work at Google, Meta, and Twitter.

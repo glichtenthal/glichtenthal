@@ -7,7 +7,7 @@
 
 I build Judgment Infrastructure to help people bring their own context, critique, and evidence to AI-assisted work. The seven skills are independent. Choose one for the decision or task in front of you.
 
-<a href="https://glichtenthal.github.io/agent-skills/"><img src="assets/catalog-social-preview.png" width="500" alt="Your judgment guides the work. Explore seven independent skills for human-led AI."></a>
+<a href="https://glichtenthal.github.io/agent-skills/"><img src="assets/catalog-social-preview.png" width="440" alt="Your judgment guides the work. Explore seven independent skills for human-led AI."></a>
 
 **[Explore the skill catalog and installation guides](https://glichtenthal.github.io/agent-skills/)**
 

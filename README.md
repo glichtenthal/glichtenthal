@@ -3,11 +3,13 @@
   <img alt="Greg Lichtenthal. Judgment Infrastructure for Human-Led AI." src="assets/banner-light.svg" width="100%">
 </picture>
 
+20+ years driving enterprise revenue and GTM strategy at Google, Meta, and Twitter.
+
 **AI can help people explore more possibilities.**
 
 I build Judgment Infrastructure to help people bring their own context, critique, and evidence to AI-assisted work. The seven skills are independent. Choose one for the decision or task in front of you.
 
-<a href="https://glichtenthal.github.io/agent-skills/"><img src="assets/catalog-social-preview.png" width="600" alt="Your judgment guides the work. Explore seven independent skills for human-led AI."></a>
+<a href="https://glichtenthal.github.io/agent-skills/"><img src="assets/catalog-social-preview.png" width="500" alt="Your judgment guides the work. Explore seven independent skills for human-led AI."></a>
 
 **[Explore the skill catalog and installation guides](https://glichtenthal.github.io/agent-skills/)**
 
@@ -29,5 +31,3 @@ I build Judgment Infrastructure to help people bring their own context, critique
 ## Judgment in practice
 
 **[Media, Tech & AI Executive Recruiter](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt)** applies this approach to career decisions for business-side roles. It began as a public custom GPT, and the current plugin is private. Use the [copy-and-paste recruiter guide](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt/blob/main/RECRUITER-GUIDE.md) for role fit, interview practice, and offer comparisons in your own ChatGPT chat.
-
-My perspective comes from 20+ years in enterprise revenue and GTM, including work at Google, Meta, and Twitter.

@@ -27,7 +27,7 @@
     <path d="M620,270.7 L640,277.8 L660,284.6 L680,290.9 L700,296.4 L720,301.1 L740,304.8 L760,307.2 L780,308.4 L800,308.3 L820,306.8 L840,304.1 L860,300.3 L880,295.4 L900,289.6 L920,283.2 L940,276.4 L960,269.3 L980,262.3 L1000,255.5 L1020,249.3 L1040,243.8 L1060,239.2 L1080,235.6 L1100,233.3 L1120,232.2 L1140,232.5 L1160,234.0 L1180,236.8 L1200,240.7 L1220,245.7 L1240,251.5 L1260,258.0 L1280,264.9 L1300,271.9 L1320,278.9" fill="none" stroke="#1f4f9f" stroke-width="2.8" stroke-linecap="round" opacity="0.36"/>
     <rect width="1280" height="320" fill="url(#fade)"/>
   </g>
-  <text x="64" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="2" fill="#c66a12">GREG LICHTENTHAL</text>
+  <text x="64" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="2" fill="#96510f">GREG LICHTENTHAL</text>
   <text x="64" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#0f1f3a">Judgment Infrastructure</text>
   <text x="64" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#0f1f3a">for Human-Led AI</text>
   <text x="64" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#4a5a73">Think clearly. Decide well. Stay in control of AI-assisted work.</text>

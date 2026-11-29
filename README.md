@@ -3,8 +3,6 @@
   <img alt="Greg Lichtenthal. Judgment Infrastructure for Human-Led AI." src="assets/banner-light.svg" width="100%">
 </picture>
 
-20+ years driving enterprise revenue and GTM strategy at Google, Meta, and Twitter.
-
 **AI can help people explore more possibilities.**
 
 I build Judgment Infrastructure to help people bring their own context, critique, and evidence to AI-assisted work. The seven skills are independent. Choose one for the decision or task in front of you.

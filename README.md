@@ -23,8 +23,8 @@ I build Judgment Infrastructure to help people bring their own context, critique
 ## Build with AI
 
 - **AI Project Steward** helps you weigh trade-offs and carry your choices through the build. [Explore Steward](https://glichtenthal.github.io/agent-skills/ai-project-steward/)
-- **Product Design Director** helps you shape how the product flows, looks, and feels to use. [Explore Product Design Director](https://glichtenthal.github.io/agent-skills/product-development/#director)
-- **Production Frontend Engineer** implements the interface and checks its layout and interactions against the design. [Explore Production Frontend Engineer](https://glichtenthal.github.io/agent-skills/product-development/#engineer)
+- **Product Design Director** helps you shape how the product flows, looks, and feels to use. [Explore Product Design Director](https://glichtenthal.github.io/agent-skills/product-design-director/)
+- **Production Frontend Engineer** implements the interface and checks its layout and interactions against the design. [Explore Production Frontend Engineer](https://glichtenthal.github.io/agent-skills/production-frontend-engineer/)
 
 ## Judgment in practice
 

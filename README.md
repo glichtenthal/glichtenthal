@@ -18,13 +18,15 @@ I spent 20+ years in enterprise revenue and go-to-market roles, weighing custome
 - **[The Quorum](https://glichtenthal.github.io/agent-skills/the-quorum/)** brings five perspectives to a decision and keeps the disagreements visible.
 - **[Test Drive](https://glichtenthal.github.io/agent-skills/test-drive/)** helps you design a trial around the evidence that would change your mind.
 
-[Choose among the four thinking skills](https://glichtenthal.github.io/agent-skills/start-here/#first-use)
+[Not sure where to start? Match your task to a skill.](https://glichtenthal.github.io/agent-skills/start-here/#first-use)
 
 ## Build with AI
 
 - **[AI Project Steward](https://glichtenthal.github.io/agent-skills/ai-project-steward/)** helps you weigh trade-offs and carry your choices through the build.
 - **[Product Design Director](https://glichtenthal.github.io/agent-skills/product-design-director/)** helps you shape how the product flows, looks, and feels to use.
 - **[Production Frontend Engineer](https://glichtenthal.github.io/agent-skills/production-frontend-engineer/)** implements the interface and checks its layout and interactions against the design.
+
+[See where each skill fits in a build](https://glichtenthal.github.io/agent-skills/product-development/)
 
 ## Judgment in practice
 

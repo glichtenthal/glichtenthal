@@ -13,6 +13,8 @@ I spent 20+ years in enterprise revenue and go-to-market roles, weighing custome
 
 ## Think and decide
 
+Make sense of context, challenge ideas, weigh trade-offs, or test before committing. Start with any one of the four skills.
+
 - **[The Briefing Room](https://glichtenthal.github.io/agent-skills/briefing-room/)** turns conflicting notes, interviews, or reports into a brief that separates facts from assumptions.
 - **[Ground Truth](https://glichtenthal.github.io/agent-skills/ground-truth/)** pressure-tests a claim or plan and surfaces its weakest assumption.
 - **[The Quorum](https://glichtenthal.github.io/agent-skills/the-quorum/)** brings five perspectives to a decision and keeps the disagreements visible.
@@ -21,6 +23,8 @@ I spent 20+ years in enterprise revenue and go-to-market roles, weighing custome
 [Not sure where to start? Match your task to a skill.](https://glichtenthal.github.io/agent-skills/start-here/#first-use)
 
 ## Build with AI
+
+Shape what gets built, design the experience, and implement it with checks. Three skills you can use alone or together.
 
 - **[AI Project Steward](https://glichtenthal.github.io/agent-skills/ai-project-steward/)** helps you weigh trade-offs and carry your choices through the build.
 - **[Product Design Director](https://glichtenthal.github.io/agent-skills/product-design-director/)** helps you shape how the product flows, looks, and feels to use.

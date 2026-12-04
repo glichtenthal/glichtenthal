@@ -5,7 +5,7 @@
 
 **AI can help people explore more possibilities.**
 
-I spent 20+ years in enterprise revenue and go-to-market roles, weighing customer feedback alongside the numbers. These seven independent skills help you bring your own context, critique, and evidence to what you decide and build with AI.
+I spent 20+ years in enterprise revenue and go-to-market roles, weighing customer feedback alongside the numbers. I built these AI skills to help you bring your own context, critique, and evidence to the decisions you make and the things you build.
 
 <a href="https://glichtenthal.github.io/agent-skills/"><img src="assets/catalog-social-preview.png" width="440" alt="Your judgment guides the work. For Claude, Codex, and ChatGPT Work."></a>
 

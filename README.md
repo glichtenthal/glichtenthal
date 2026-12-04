@@ -7,9 +7,9 @@
 
 I spent 20+ years in enterprise revenue and go-to-market roles, weighing customer feedback alongside the numbers. These seven independent skills help you bring your own context, critique, and evidence to what you decide and build with AI.
 
-<a href="https://glichtenthal.github.io/agent-skills/"><img src="assets/catalog-social-preview.png" width="440" alt="Your judgment guides the work. Explore seven independent skills for human-led AI."></a>
+<a href="https://glichtenthal.github.io/agent-skills/"><img src="assets/catalog-social-preview.png" width="440" alt="Your judgment guides the work. For Claude, Codex, and ChatGPT Work."></a>
 
-**[Browse the seven skills](https://glichtenthal.github.io/agent-skills/)** · [Install a skill for Claude, Codex, or ChatGPT Work](https://glichtenthal.github.io/agent-skills/releases/)
+**[Browse the catalog](https://glichtenthal.github.io/agent-skills/)** · [Install a skill for Claude, Codex, or ChatGPT Work](https://glichtenthal.github.io/agent-skills/releases/)
 
 ## Think and decide
 
